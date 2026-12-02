@@ -1,5 +1,5 @@
 # LearnToCode
-I am a complete novice when it comes to code, but I am on the path of learning. This repo will be a collection of scripts I personally wrote and annotated. They are tutorials I wrote to myself to help me learn core concepts and as a reference for when I get lost.
+This repo will be a collection of scripts I am personally writing and annotating while I learn to code. They are tutorials I wrote to myself to help me learn core concepts and as a reference for when I get lost.
 
 I thought it would be interesting to write a script that teaches you how to script (literally), and that is what I set out to do. I found it exceptionally helpful for myself, so maybe it can also be helpful others! I get bored quickly so I tend to make the themes more interesting, but they may not be to everyone's taste. I would also like to start figuring out how Git works, so this seems like a good path for me.
 
